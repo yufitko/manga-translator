@@ -1,0 +1,51 @@
+{
+  "manifest_version": 3,
+  "name": "Manga Translator",
+  "version": "1.0",
+  "description": "Translate manga text to your preferred language.",
+  "permissions": [
+    "activeTab",
+    "contextMenus",
+    "storage",
+    "scripting",
+    "commands"
+  ],
+  "host_permissions": [
+    "https://api.mymemory.translated.net/*",
+    "https://cors-anywhere.herokuapp.com/*",
+    "https://translate.googleapis.com/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "images/icon16.png"
+  },
+  "icons": {
+    "16": "images/icon16.png",
+    "48": "images/icon16.png",
+    "128": "images/icon16.png"
+  },
+  "content_scripts": [
+    {
+      "js": ["tesseract.min.js", "content.js"],
+      "matches": ["<all_urls>"]
+    }
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "commands": {
+    "translate-selection": {
+      "suggested_key": {
+        "default": "Alt+T"
+      },
+      "description": "Translate selected text"
+    }
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["tesseract/*"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Manga Translator</title>
+    <style>
+      body {
+        width: 200px;
+        padding: 10px;
+        font-family: Arial, sans-serif;
+      }
+      button {
+        width: 100%;
+        padding: 8px;
+        margin: 5px 0;
+        background: #4a90e2;
+        color: white;
+        border: none;
+        border-radius: 4px;
+        cursor: pointer;
+      }
+      button:hover {
+        background: #357abd;
+      }
+      select {
+        width: 100%;
+        padding: 5px;
+        margin: 5px 0;
+      }
+      .status {
+        margin-top: 10px;
+        font-size: 12px;
+        color: #666;
+      }
+    </style>
+  </head>
+  <body>
+    <div>
+      <select id="targetLang">
+        <option value="en">English</option>
+        <option value="es">Spanish</option>
+        <option value="fr">French</option>
+        <option value="de">German</option>
+        <option value="zh">Chinese</option>
+        <option value="ja">Japanese</option>
+        <option value="ko">Korean</option>
+      </select>
+      <button id="translateBtn">Translate Page</button>
+      <button id="clearBtn">Clear Translations</button>
+      <div id="status" class="status">Select text to translate</div>
+    </div>
+    <script src="popup.js"></script>
+  </body>
+</html>

@@ -1,0 +1,14 @@
+.translation-overlay {
+  position: fixed;
+  background: rgba(0, 0, 0, 0.8);
+  color: white;
+  padding: 5px 10px;
+  border-radius: 4px;
+  z-index: 10000;
+  max-width: 300px;
+  font-size: 14px;
+  pointer-events: none;
+  font-family: Arial, sans-serif;
+  line-height: 1.4;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
